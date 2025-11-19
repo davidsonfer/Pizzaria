@@ -107,7 +107,3 @@ Middleware verifica:
 | POST   | `/order/add`        | Adicionar item                |
 | POST   | `/order/send`       | Enviar pedido                 |
 | GET    | `/orders`           | Listar pedidos prontos        |
-
----
-Desenvolvedor Fullstack
-📧 [contato@exemplo.com](mailto:contato@exemplo.com)
